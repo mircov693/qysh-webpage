@@ -57,7 +57,6 @@
   "integration-auto-count": "Automatic session counting during usage",
   "integration-status": "Battery level & connection status",
   "integration-notifications": "Notifications: not in charger, connection lost, battery low/full",
-  "integration-settings": "Adjust device settings on supported models (experimental, may be limited or removed)",
   "integration-device-count": "Up to three devices simultaneously",
   "integrations-compatibility": "Compatible devices: IQOS ILUMA ONE, IQOS ILUMA, IQOS ILUMA PRIME, IQOS ILUMA i and IQOS ILUMA i PRIME. Available functions may vary depending on the model.",
 
@@ -154,8 +153,6 @@
   "faq-answer-pairing-not-found": "The device is probably connected to another app or another phone and is therefore not visible. Disconnect it there or close the other app, turn the device off and on again, and start the pairing again.",
   "faq-question-watch-companion": "Does the Watch OS/Wear OS app work without the iOS/Android app?",
   "faq-answer-watch-companion": "No, the Watch OS/Wear OS app requires an active connection to the iOS/Android app to display data and device information.",
-  "faq-question-device-settings": "When can I change my device settings?",
-  "faq-answer-device-settings": "Device settings can only be changed when the device is connected and the Holder is inside the charging case (except for IQOS ILUMA ONE).",
   "faq-question-multiple-session-recognition": "What is Multiple Session Recognition?",
   "faq-answer-multiple-session-recognition": "This feature automatically adds all sessions once the Holder is recharged in the charging case. Note: When Pause Mode is used, the number of sessions cannot be detected correctly.",
   "faq-question-offline-sessions": "Are sessions tracked when my device is not connected to my phone?",

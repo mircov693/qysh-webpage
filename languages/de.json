@@ -57,7 +57,6 @@
   "integration-auto-count": "Automatische Zählung der Sessions bei Nutzung",
   "integration-status": "Akku‑Level & Verbindungsstatus",
   "integration-notifications": "Benachrichtigungen: nicht im Ladecase, Verbindung verloren, Akku schwach/voll",
-  "integration-settings": "Geräteeinstellungen bei unterstützten Modellen anpassen (experimentell, kann eingeschränkt werden oder entfallen)",
   "integration-device-count": "Bis zu drei Geräte gleichzeitig",
   "integrations-compatibility": "Kompatible Geräte: IQOS ILUMA ONE, IQOS ILUMA, IQOS ILUMA PRIME, IQOS ILUMA i und IQOS ILUMA i PRIME. Der Funktionsumfang kann je nach Modell variieren.",
 
@@ -154,8 +153,6 @@
   "faq-answer-pairing-not-found": "Wahrscheinlich ist das Gerät gerade mit einer anderen App oder einem anderen Handy verbunden und deshalb nicht sichtbar. Trenne dort die Verbindung oder schließe die andere App, schalte das Gerät einmal aus und wieder ein und starte die Kopplung erneut.",
   "faq-question-watch-companion": "Funktioniert die Watch OS/Wear OS - App auch ohne die iOS/Android-App?",
   "faq-answer-watch-companion": "Nein, die Watch OS/Wear OS - App benötigt eine aktive Verbindung zur iOS/Android-App, um Daten und Geräteinformationen anzuzeigen.",
-  "faq-question-device-settings": "Wann kann ich die Einstellungen meines Geräts ändern?",
-  "faq-answer-device-settings": "Die Geräteeinstellungen können nur geändert werden, wenn das Gerät verbunden ist und sich der Holder im Ladecase befindet (außer bei IQOS ILUMA ONE).",
   "faq-question-multiple-session-recognition": "Was ist die Mehrfache Sessionserkennung?",
   "faq-answer-multiple-session-recognition": "Diese Funktion fügt automatisch alle Sessions hinzu, sobald der Holder des Geräts wieder im Ladecase geladen wurde. Hinweis: Bei Nutzung des Pause-Modus kann die Anzahl der Sessions nicht korrekt erkannt werden.",
   "faq-question-offline-sessions": "Werden Sessions erfasst, wenn mein Gerät nicht mit dem Handy verbunden ist?",
